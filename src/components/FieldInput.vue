@@ -12,9 +12,9 @@ function update(event: Event) {
 <template>
   <label class="field">
     <span>{{ field.label }}<small v-if="field.unit">{{ field.unit }}</small></span>
-    <select v-if="field.type === 'select'" :value="value" :name="field.key" @change="update">
+    <select v-if="field.type === 'select'" :value="value" :name="field.key" :data-testid="'field-' + field.key" @change="update">
       <option v-for="option in field.options" :key="option">{{ option }}</option>
     </select>
-    <input v-else :value="value" :name="field.key" :type="field.type" :min="field.min" :max="field.max" :step="field.step ?? 'any'" @input="update" />
+    <input v-else :value="value" :name="field.key" :data-testid="'field-' + field.key" :type="field.type" :min="field.min" :max="field.max" :step="field.step ?? 'any'" @input="update" />
   </label>
 </template>

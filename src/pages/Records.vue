@@ -20,7 +20,7 @@ const visible = computed(() => matchingRecords(app.state.items, query.value, gro
 
 <template>
   <main>
-    <SectionHead :title="meta.modules[1]" hint="筛选本批资料。演算可直接引用这里的记录。">
+    <SectionHead :title="meta.modules[1]" hint="筛选本批资料。修改座位或琴架坐标会使引用它的演算失效并重算；仅修改备注不影响有效性，仍可照常签发。">
       <AppButton v-if="editable" primary @click="edited = emptyRecord(fields)">新增记录</AppButton>
     </SectionHead>
     <section class="panel">

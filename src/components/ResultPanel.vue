@@ -2,6 +2,7 @@
 import type { Result } from '../core/types'
 import PlotPanel from './PlotPanel.vue'
 import MetricsStrip from './MetricsStrip.vue'
+import GesturePanel from './GesturePanel.vue'
 defineProps<{ result: Result }>()
 </script>
 
@@ -13,5 +14,6 @@ defineProps<{ result: Result }>()
         <div><h3>{{ finding.title }}</h3><p>{{ finding.detail }}</p></div><StatusPill :tone="finding.tone">{{ finding.value }}</StatusPill>
       </li></ul>
     </section>
+    <GesturePanel v-if="result.gesture" :report="result.gesture" />
   </div>
 </template>

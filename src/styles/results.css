@@ -27,3 +27,44 @@
 .scenario { display: grid; gap: 2px; text-align: left; padding: 9px 11px; border: 1px solid var(--line); color: var(--fg); background: var(--panel); }
 .scenario[aria-pressed=true] { background: var(--panel-strong); border-color: var(--accent); }
 .scenario small { font-size: 12px; }
+
+/* 手势起止区间推演 */
+.form-subhead { font-size: 16px; letter-spacing: -.01em; margin: 18px 0 8px; padding-top: 14px; border-top: 1px solid var(--line); }
+.field-hint { font-size: 13px; margin: 0 0 12px; }
+.stale-banner { border-color: var(--warn); background: color-mix(in oklch, var(--warn), var(--panel) 88%); }
+.stale-title { font-size: 17px !important; margin: 0; }
+.stale-banner p { margin: 10px 0 0; font-size: 14px; }
+.gesture-panel { background: var(--panel); border: 1px solid var(--line); padding: clamp(16px,2vw,27px); }
+.gesture-panel h2 { margin-bottom: 8px; }
+.gesture-intro { font-size: 13px; margin-bottom: 12px; }
+.gesture-legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+.gesture-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend-swatch { width: 14px; height: 10px; display: inline-block; }
+.legend-swatch.visible { background: var(--panel-strong); border: 1px solid var(--line); }
+.legend-swatch.blocked { background: var(--warn); }
+.legend-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); display: inline-block; }
+.gesture-seats { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.gesture-seat { border-top: 1px solid var(--line); padding-top: 13px; }
+.gesture-seat-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; }
+.gesture-seat-head h3 { margin: 0; font-size: 15px; }
+.gesture-track { position: relative; height: 26px; background: var(--panel-strong); border: 1px solid var(--line); overflow: hidden; border-radius: 2px; }
+.gesture-endpoint { position: absolute; top: 50%; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); transform: translate(-50%, -50%); z-index: 2; box-shadow: 0 0 0 2px var(--panel); }
+.gesture-block { position: absolute; top: 3px; bottom: 3px; background: color-mix(in oklch, var(--warn), var(--panel) 12%); border-left: 2px solid var(--warn); border-right: 2px solid var(--warn); display: flex; align-items: center; justify-content: center; min-width: 4px; }
+.gesture-block-label { font: 600 10px var(--code); color: var(--inverse); background: var(--warn); padding: 1px 5px; border-radius: 2px; white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+.gesture-block-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 5px; font-size: 12.5px; }
+.gesture-block-list strong { color: var(--warn); font-weight: 600; }
+.gesture-block-list p { margin: 2px 0 0; font-size: 12px; line-height: 1.55; }
+.gesture-clear { color: var(--good); font-size: 13px; }
+.gesture-seat[data-tone=good] .gesture-block-list { display: none; }
+/* 交接签发流程 */
+.voucher-panel .actions h2 { margin-bottom: 0; }
+.sign-flow { display: grid; gap: 13px; margin-top: 14px; }
+.confirm-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.confirmed-line { font-size: 13px; color: var(--good); font-weight: 600; }
+.stale-note { border: 1px solid var(--warn); background: color-mix(in oklch, var(--warn), var(--panel) 90%); padding: 11px 14px; margin: 0; font-size: 13.5px; color: var(--fg); display: grid; gap: 6px; }
+.success-note { color: var(--good); font-size: 14px; margin: 0; }
+.voucher-meta { display: grid; gap: 8px; margin: 12px 0 0; }
+.voucher-meta > div { display: grid; grid-template-columns: 96px 1fr; gap: 10px; font-size: 13px; border-top: 1px solid var(--line); padding-top: 8px; }
+.voucher-meta dt { color: var(--muted); }
+.voucher-meta dd { margin: 0; }
+.run-choice .pill { justify-self: start; }
